@@ -1,0 +1,25 @@
+before any device is opened: 0 session(s) for this process across render endpoints
+opened 'Speakers (Studio Display Audio)' via 'Windows Audio'
+after open 1: 1 session(s) for this process across render endpoints
+  {0.0.0.00000000}.{24218828-0c59-41e3-b978-710de7b3b48a}|\Device\HarddiskVolume3\Users\eecol\projects\juce-wasapi-session-repro\build\SessionRepro_artefacts\Release\SessionRepro.exe%b{00200016-0003-0000-0300-000000001000}|0%b3828  [active]
+after open 2 of the same device: 1 session(s) for this process across render endpoints
+  {0.0.0.00000000}.{24218828-0c59-41e3-b978-710de7b3b48a}|\Device\HarddiskVolume3\Users\eecol\projects\juce-wasapi-session-repro\build\SessionRepro_artefacts\Release\SessionRepro.exe%b{00200016-0003-0000-0300-000000001000}|0%b3828  [active]
+after open 3 of the same device: 1 session(s) for this process across render endpoints
+  {0.0.0.00000000}.{24218828-0c59-41e3-b978-710de7b3b48a}|\Device\HarddiskVolume3\Users\eecol\projects\juce-wasapi-session-repro\build\SessionRepro_artefacts\Release\SessionRepro.exe%b{00200016-0003-0000-0300-000000001000}|0%b3828  [active]
+
+1 output device(s) available:
+  Speakers (Studio Display Audio)
+only one output device; skipping the device-switch phase
+
+after switching the device type to low-latency: 2 session(s) for this process across render endpoints
+  {0.0.0.00000000}.{24218828-0c59-41e3-b978-710de7b3b48a}|\Device\HarddiskVolume3\Users\eecol\projects\juce-wasapi-session-repro\build\SessionRepro_artefacts\Release\SessionRepro.exe%b{00000000-0000-0000-0000-000000000000}|0%b3828  [active]
+  {0.0.0.00000000}.{24218828-0c59-41e3-b978-710de7b3b48a}|\Device\HarddiskVolume3\Users\eecol\projects\juce-wasapi-session-repro\build\SessionRepro_artefacts\Release\SessionRepro.exe%b{00200016-0003-0000-0300-000000001000}|0%b3828  [inactive]
+after switching the device type back to standard: 2 session(s) for this process across render endpoints
+  {0.0.0.00000000}.{24218828-0c59-41e3-b978-710de7b3b48a}|\Device\HarddiskVolume3\Users\eecol\projects\juce-wasapi-session-repro\build\SessionRepro_artefacts\Release\SessionRepro.exe%b{00000000-0000-0000-0000-000000000000}|0%b3828  [inactive]
+  {0.0.0.00000000}.{24218828-0c59-41e3-b978-710de7b3b48a}|\Device\HarddiskVolume3\Users\eecol\projects\juce-wasapi-session-repro\build\SessionRepro_artefacts\Release\SessionRepro.exe%b{00200016-0003-0000-0300-000000001000}|0%b3828  [active]
+
+after the device is closed: 2 session(s) for this process across render endpoints
+  {0.0.0.00000000}.{24218828-0c59-41e3-b978-710de7b3b48a}|\Device\HarddiskVolume3\Users\eecol\projects\juce-wasapi-session-repro\build\SessionRepro_artefacts\Release\SessionRepro.exe%b{00000000-0000-0000-0000-000000000000}|0%b3828  [inactive]
+  {0.0.0.00000000}.{24218828-0c59-41e3-b978-710de7b3b48a}|\Device\HarddiskVolume3\Users\eecol\projects\juce-wasapi-session-repro\build\SessionRepro_artefacts\Release\SessionRepro.exe%b{00200016-0003-0000-0300-000000001000}|0%b3828  [inactive]
+
+distinct sessions this process created: 2 (a correct implementation joins the default session of each endpoint it opens, GUID_NULL)
